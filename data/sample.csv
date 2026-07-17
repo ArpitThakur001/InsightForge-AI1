@@ -1,0 +1,39 @@
+date,revenue,customers,new_customers,churn_rate,satisfaction,segment,region,channel,product,support_tickets
+2026-01-01,18240,420,18,3.1,4.5,Enterprise,North America,Direct,Platform,14
+2026-01-02,19680,438,20,3.0,4.6,Enterprise,Europe,Partner,Platform,13
+2026-01-03,20510,455,17,2.9,4.6,SMB,Asia-Pacific,Organic,Automation,12
+2026-01-04,21340,472,19,2.8,4.7,SMB,North America,Paid,Automation,11
+2026-01-05,22120,490,18,2.8,4.7,Mid-Market,Europe,Direct,Analytics,10
+2026-01-06,23460,508,20,2.7,4.7,Mid-Market,North America,Partner,Analytics,10
+2026-01-07,22980,520,16,2.7,4.8,Enterprise,Asia-Pacific,Organic,Platform,9
+2026-01-08,24110,541,21,2.6,4.8,Enterprise,Europe,Paid,Insights,9
+2026-01-09,24750,560,19,2.6,4.8,SMB,North America,Direct,Insights,9
+2026-01-10,25320,578,18,2.5,4.8,SMB,Europe,Partner,Automation,8
+2026-01-11,26180,596,21,2.5,4.8,Mid-Market,Asia-Pacific,Organic,Analytics,8
+2026-01-12,26940,614,18,2.4,4.9,Mid-Market,North America,Paid,Platform,8
+2026-01-13,27580,630,16,2.4,4.9,Enterprise,Europe,Direct,Platform,7
+2026-01-14,28220,648,18,2.4,4.9,Enterprise,North America,Partner,Insights,7
+2026-01-15,28990,667,19,2.3,4.9,SMB,Asia-Pacific,Organic,Insights,7
+2026-01-16,29730,685,18,2.3,4.9,SMB,Europe,Paid,Analytics,7
+2026-01-17,30540,704,19,2.2,4.9,Mid-Market,North America,Direct,Analytics,6
+2026-01-18,31280,722,18,2.2,4.9,Mid-Market,Europe,Partner,Platform,6
+2026-01-19,32010,739,17,2.2,4.9,Enterprise,Asia-Pacific,Organic,Platform,6
+2026-01-20,32840,757,18,2.1,5.0,Enterprise,North America,Paid,Insights,6
+2026-01-21,33490,775,18,2.1,5.0,SMB,Europe,Direct,Insights,6
+2026-01-22,34220,792,17,2.1,5.0,SMB,North America,Partner,Automation,5
+2026-01-23,34980,810,18,2.0,5.0,Mid-Market,Asia-Pacific,Organic,Automation,5
+2026-01-24,35740,828,18,2.0,5.0,Mid-Market,Europe,Paid,Analytics,5
+2026-01-25,36510,845,17,2.0,5.0,Enterprise,North America,Direct,Platform,5
+2026-01-26,37280,862,17,1.9,5.0,Enterprise,Europe,Partner,Platform,5
+2026-01-27,38020,880,18,1.9,5.0,SMB,Asia-Pacific,Organic,Insights,4
+2026-01-28,38810,899,19,1.9,5.0,SMB,North America,Paid,Insights,4
+2026-01-29,39560,918,19,1.8,5.0,Mid-Market,Europe,Direct,Automation,4
+2026-01-30,40320,937,19,1.8,5.0,Mid-Market,North America,Partner,Automation,4
+2026-01-31,41080,955,18,1.8,5.0,Enterprise,Asia-Pacific,Organic,Analytics,4
+2026-02-01,41890,973,18,1.7,5.0,Enterprise,Europe,Paid,Analytics,4
+2026-02-02,42700,992,19,1.7,5.0,SMB,North America,Direct,Platform,4
+2026-02-03,43520,1010,18,1.7,5.0,SMB,Europe,Partner,Platform,4
+2026-02-04,44340,1029,19,1.6,5.0,Mid-Market,Asia-Pacific,Organic,Insights,3
+2026-02-05,45160,1048,19,1.6,5.0,Mid-Market,North America,Paid,Insights,3
+2026-02-06,45970,1067,19,1.6,5.0,Enterprise,Europe,Direct,Automation,3
+2026-02-07,46820,1086,19,1.5,5.0,Enterprise,North America,Partner,Automation,3
