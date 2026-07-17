@@ -54,8 +54,3 @@ The dashboard works best with a CSV that includes these fields:
 - `channel`
 - `product`
 
-## Notes
-
-- This project is fully Streamlit-based.
-- It does not depend on React, Vite, Node.js, Express, TypeScript, Firebase, Tailwind, or Docker.
-- The design system and code were created to be original and distinct.
